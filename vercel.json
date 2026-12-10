@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/api/health", "destination": "/api/index?route=health" },
+    { "source": "/api/:collection/:id", "destination": "/api/index?route=:collection/:id" },
+    { "source": "/api/:collection", "destination": "/api/index?route=:collection" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
